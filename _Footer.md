@@ -1,2 +1,2 @@
-Backlog Refinement
-Entscheidungen
+* Backlog Refinement
+* Entscheidungen
