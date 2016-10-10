@@ -5,4 +5,4 @@ Mittwoch 05.10.2016
 | Editieren Metadaten Set      | Schumacher     |   Der Wunsch wäre alle Medieneinträge sind in Listen sortiert. Das zuletzt bearbeitet zuoberst. Einwand ENT: Es muss zuerst die Sortierung im Backend eingebaut wird. Wird im Sprint 10.10 eingebaut, anschliessend entscheid ob das Änderungsdatum die default Sortierung sein kann. |
 | Eingabe mit Enter verhalten| Schumacher     |ENT: Überall wo es ein Formular gibt führt enter zu speichern. Speichern soll aber über den Button laufen. Wird im Sprint 10.10 eingebaut.|
 
-___________________________________________________________________________________________________________________________
+_________________________________________________________________________________
