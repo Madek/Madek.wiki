@@ -3,6 +3,7 @@ Issues
 - https://github.com/Madek/Madek/issues/507
 - https://github.com/Madek/Madek/issues/581
 - https://github.com/Madek/Madek/issues/657
+- https://github.com/Madek/Madek/issues/658
 
 
 ***
