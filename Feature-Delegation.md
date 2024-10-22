@@ -37,7 +37,7 @@ Mittels Delegations sollen Einzelpersonen (oder Gruppen) mit institutionellen Au
   - Notifikationen nur an Supervisor
   - Notifikationen an eine unüpersönliche E-Mail-Adresse.
 
-Details ([#551](https://github.com/Madek/Madek/issues/551))
+Details
 ```
 +--------------------------------++-----------------------------------------------------------------------+
 | Notification settings          || Entities to be notified                                               |
