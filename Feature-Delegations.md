@@ -25,8 +25,8 @@ Mittels Delegations sollen Einzelpersonen (oder Gruppen) mit institutionellen Au
 - Bei der Übertragung der Verantwortlichkeit kann die Delegation als Einzelperson-Berechtigung bestehen bleiben. Diese Einstellung ist voreingestellt, kann vom User für die einzelnen Berechtigungsstufen abgewählt werden.
 
 ## API
-- _**ToDo**_ Die Delegations sind in der API sichtbar.
-- _**ToDo**_ In der API kann die Berechtigung auf Elemente pro User abgefragt werden unabhängig, ob die Berechtigung über Einzelberechtigung oder Delegation erteilt wurde.
+- [ ] _**ToDo**_ Die Delegations sind in der API sichtbar.
+- [ ] _**ToDo**_ In der API kann die Verantwortlichkeit sowohl auf Medieneinträge wie auf Sets pro User abgefragt werden unabhängig, ob die Berechtigung über Einzelberechtigung oder Delegation erteilt wurde.
 
 ## Notifikationen (Webapp)
 - Notifikationen müssen auch für Delegations funktionieren (siehe -> Notifikationen)
