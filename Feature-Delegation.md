@@ -38,19 +38,21 @@ Mittels Delegations sollen Einzelpersonen (oder Gruppen) mit institutionellen Au
   - Notifikationen an eine unüpersönliche E-Mail-Adresse.
 
 Details ([#551](https://github.com/Madek/Madek/issues/551))
-`+--------------------------------++-----------------------------------------------------------------------+`
-`| Notification settings          || Entities to be notified                                               |`
-`+================================++=======================================================================+`
-`| All members | DG Email defined || Supervisors | Sv mail | Users | Ur mail | Groups | Gp mail | DG Email | `
-`+-------------+------------------++-------------+---------+-------+---------+--------+---------+----------+`
-`| true        | no               || yes         | setting | yes   | setting | yes    | setting | no       | *)`
-`| true        | yes              || yes         | no      | yes   | no      | yes    | no      | yes      |`
-`| false       | no               || yes         | setting | no    | no      | no     | no      | no       |`
-`| false       | yes              || yes         | no      | no    | no      | no     | no      | yes      |`
-`+-------------+------------------++-------------+---------+-------+---------+--------+---------+----------+`
-`*) Avoid multiple Emails for Supervisors, if Supervisor is also Group Member or listet as User`
-`DG = Delegation`
-`Sv = Supervisor`
-`Ur = User`
-`Gp = Group`
+```
++--------------------------------++-----------------------------------------------------------------------+
+| Notification settings          || Entities to be notified                                               |
++================================++=======================================================================+
+| All members | DG Email defined || Supervisors | Sv mail | Users | Ur mail | Groups | Gp mail | DG Email |
++-------------+------------------++-------------+---------+-------+---------+--------+---------+----------+
+| true        | no               || yes         | setting | yes   | setting | yes    | setting | no       | *)
+| true        | yes              || yes         | no      | yes   | no      | yes    | no      | yes      |
+| false       | no               || yes         | setting | no    | no      | no     | no      | no       |
+| false       | yes              || yes         | no      | no    | no      | no     | no      | yes      |
++-------------+------------------++-------------+---------+-------+---------+--------+---------+----------+
+*) Avoid multiple Emails for Supervisors, if Supervisor is also Group Member or listet as User
+DG = Delegation
+Sv = Supervisor
+Ur = User
+Gp = Group
+```
 Umsetzung siehe [#551](https://github.com/Madek/Madek/issues/551)
