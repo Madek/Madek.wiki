@@ -12,7 +12,7 @@ Mittels Delegations sollen Einzelpersonen (oder Gruppen) mit institutionellen Au
 ### Anforderungen
 
 ## Erstellung und Bearbeitung (Admin App)
-- Delegations werden in der Admin erstellt, mutiert und gelöscht.
+- Delegations werden in der Admin App erstellt, mutiert und gelöscht.
 - Die Bezeichnung für Delegations kann frei gewählt werden.
 - Jede Delegation kann mit einem Admin-Kommentar versehen werden. Dieser Kommentar ist nur in der Admin App sichtbar.
 - Delegations können Einzelpersonen oder Gruppen zugewiesen werden, sie können auch ohne User bestückt bleiben.
@@ -34,8 +34,8 @@ Mittels Delegations sollen Einzelpersonen (oder Gruppen) mit institutionellen Au
 ## Notifkationen (Notifikationen Admin App)
 - Bei den Delegations können unterschiedliche Notifkationseinstellungen gesetzt werden:
   - Notifikationen an alle Delegations-Mitglieder
-  - Notifikationen nur an Supervisor
-  - Notifikationen an eine unüpersönliche E-Mail-Adresse.
+  - Notifikationen nur an Supervisor(en)
+  - Notifikationen an eine unpersönliche E-Mail-Adresse: anstelle an eine User-Email-Adresse können Notifikationen an eine Institutionelle Adresse geschickt werden (Ticket-System etc.).
 
 Details
 ```
