@@ -29,5 +29,10 @@ Mittels Delegations sollen Einzelpersonen (oder Gruppen) mit institutionellen Au
 - In der API kann die Berechtigung auf Elemente pro User abgefragt werden unabhängig, ob die Berechtigung über Einzelberechtigung oder Delegation erteilt wurde.
 
 ## Notifikationen (Webapp)
+- Notifikationen müssen auch für Delegations funktionieren (siehe -> Notifikationen)
 
 ## Notifkationen (Notifikationen Admin App)
+- Bei den Delegations können unterschiedliche Notifkationseinstellungen gesetzt werden:
+ - Notifikationen an alle Delegatiions-Mitglieder
+ - Notifikationen nur an Supervisor
+ - Notifikationen an eine unüpersönliche E-Mail-Adresse.
