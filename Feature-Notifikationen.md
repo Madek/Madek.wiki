@@ -30,14 +30,17 @@ siehe [#409](https://github.com/Madek/Madek/issues/409) et al.
 
 ### Notifikations-Ausgabe (Webapp)
 - Notifikationen werden nach Anwendung gruppiert dargestellt.
-- Notifikationen werden nach Datum (Tag) zusammengefasst. Anzeige mit mehr als drei Einträgen sind zugeklappt dargestellt.
+- Notifikationen werden nach Datum (Tag) aufklappbar zusammengefasst. Anzeige mit mehr als drei Einträgen sind zugeklappt dargestellt.
 - Eine Notifikation umfasst in der Darstellung:
   - das Datum
   - bei mehreren Einträgen pro Tag: die Uhrzeit
   - den Titel als Link zum entsprechenden Eintrag (Medieneintrag bzw. Set)
   - ggf. Zusatzinformation gemäss Anwendung
-- Jede einzelne Notifikation kann einzeln oder Zusammengefasste können als Zusammenfassung entfernt werden.
+- Jede einzelne Notifikation kann einzeln oder Zusammengefasste pro Tag können als ganze Zusammenfassung entfernt werden.
 
-### Notifkations-Ausgabe (E-Mail)
+### Notifikations-Ausgabe (E-Mail)
+- Die Darstellung in der E-Mail wird von der Darstellung in der Webapp übernommen.
+- Die Aufklapp-Funktion der Zusammenfassung entfällt. Zusammenfassung wird über Einrückung dargestllt.
+- Die maximale Aufführung von Einträgen beträgt 150 pro E-Mail.
 
 ## Implementierung
