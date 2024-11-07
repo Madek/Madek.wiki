@@ -54,7 +54,7 @@ Issues
 
 #### Prämissen
 
-- Pro reale Person kann es zwei Benutzer geben: je einen Domänen-Benutzer und einen Madek-Benutzer (theoretisch auch mehrere lokale Madek-Benutzer, aber niemals mehrere Domänen-Benutzer)
+- Pro reale Person kann es zwei Benutzer geben: je einen Domänen-Benutzer und einen Madek-Benutzer (theoretisch auch mehrere Madek-Benutzer, aber niemals mehrere Domänen-Benutzer)
 - Personen sollen im Frontend selbsterklärend sein (d.h. es soll keine Abfrage auf den Benutzer nötig sein, um die nötigen Informationen darzustellen)
 
 #### Vorgeschlagene Variante
@@ -65,7 +65,7 @@ Issues
 Die Konsistenz zwischen IID-Paaren und Fremdschlüssel wird durch folgende Regeln in der DB abgesichert:
 - Jeder Benutzer muss eine Person referenzieren (NOT NULL, wie bisher)
 - Domänen-Benutzer muss Person mit identischer Domänen-IID referenzieren (CONSTRAINT TRIGGER, neu)
-- Lokaler Benutzer kann beliebige Person referenzieren (mit oder ohne Domänen-IID)
+- Eigenständiger Benutzer kann beliebige Person referenzieren (mit oder ohne Domänen-IID)
 - IID ist sowohl innerhalb Benutzer wie Personen UNIQUE (wie bisher)
 
 Ausserdem darf keine Person/Benutzer-Kombination mit identischer Domänen-IID existieren, welche nicht per FK verbunden sind. Diese Regel ist aufgrund obiger Regeln automatisch erfüllt. 
