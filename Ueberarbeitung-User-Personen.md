@@ -41,20 +41,21 @@ Die Modellanpassung soll bereits vor dem aktiven Sync umgesetzt werden.
 
 #### Begriffe
 
-- IID = Kombischlüssel Institution + Institutional ID
-- Domänen-Benutzer = Benutzer welche zu einem externen Auth System gehören -> `user.institution = "zhdk.ch"` (korrespondiert mit `auth_system.managed_domain = "zhdk.ch"`)
-- Lokale Benutzer = Benutzer welche nicht zu einem externen Auth System gehören -> `user.institution = "local"`
-  - Der Begriff "externe Benutzer" im Sinne von "nicht der Organisation angehörig" sollte vermieden werden. 
+- __IID__: Kombischlüssel Institution + Institutional ID
+- __Domänen-Benutzer__ oder __Gebundener Benutzer__: Benutzer welche einem externen Auth System entstammen und eine IID haben (`user.institutional_id IS NOT NULL`)
+- "Eigenständiger Benutzer" aka "ungebundener Benutzer" aka "Madek-Benutzer" = Benutzer welche nicht einem externen Auth System entstammen bzw. keine IID haben (`user.institutional_id IS NULL`)
+
+(Beachte, dass eine Madek-Instanz auch eine Auth-Anbindung haben könnte, welche nicht via IID synchronisiert, sondern z.b. via E-Mail oder Loginname. Die Benutzer erscheinen dann als "eigenständig". Das spielt aber für das folgende Konzept keine weitere Rolle). 
 
 #### Prämissen
 
-- Pro reale Person kann es zwei Benutzer geben: je ein Domänenbenutzer und ein lokaler Benutzer (theoretisch auch mehrere lokale Benutzer, aber niemals mehrere Domänen-Benutzer)
+- Pro reale Person kann es zwei Benutzer geben: je einen Domänen-Benutzer und einen Madek-Benutzer (theoretisch auch mehrere lokale Madek-Benutzer, aber niemals mehrere Domänen-Benutzer)
 - Personen sollen im Frontend selbsterklärend sein (d.h. es soll keine Abfrage auf den Benutzer nötig sein, um die nötigen Informationen darzustellen)
 
 #### Vorgeschlagene Variante
 
 - Der Fremdschlüssel `user.person_id` wird beibehalten und bleibt zwingend für alle Benutzer (NOT NULL)
-- IID für Benutzer und Personen gibt es nur im Kontext der Domäne
+- IID für Benutzer gibt es nur im Kontext der Domäne
 
 Die Konsistenz zwischen IID-Paaren und Fremdschlüssel wird durch folgende Regeln in der DB abgesichert:
 - Jeder Benutzer muss eine Person referenzieren (NOT NULL, wie bisher)
@@ -64,10 +65,10 @@ Die Konsistenz zwischen IID-Paaren und Fremdschlüssel wird durch folgende Regel
 
 Ausserdem darf keine Person/Benutzer-Kombination mit identischer Domänen-IID existieren, welche nicht per FK verbunden sind. Diese Regel ist aufgrund obiger Regeln automatisch erfüllt. 
 
-Domänen-Benutzer und -Personen durch durch den Sync erstellt, daher ist normalerweise keine manuelle Arbeit erforderlich, um die IID-Konsistenz sicherzustellen. 
+Domänen-Benutzer und -Personen werden durch durch den Sync erstellt, daher ist normalerweise keine manuelle Arbeit erforderlich, um die IID-Konsistenz sicherzustellen. 
 
 Q&A
-- Wie kann man bei Nicht-Domänen-Personen manuell ein ID zur Disambiguierung im Frontend hinterlegen? -> Kann bei Bedarf im Feld `identification_info` hinterlegt werden. Das IID soll nicht verwendet werden, da es für die Domänenanbindung reserviert ist. 
+- Wie kann man bei Nicht-Domänen-Personen manuell ein ID zur Disambiguierung im Frontend hinterlegen? Das ist nicht empfohlen, aber auch nicht verboten.  
 
 #### Use Cases
 
