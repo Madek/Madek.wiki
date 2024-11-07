@@ -35,9 +35,14 @@ Issues
 
 ![image](https://github.com/user-attachments/assets/e9586a81-b716-45f9-bf17-a79171975b17)
 
-### Umsetzungskonzept Personen-User-Modellanpassung (22.10.2024)
+### Umsetzungskonzept Personen-User-Modellanpassung (22.10.2024, überarbeitet 07.11.2024)
 
-Die Modellanpassung soll bereits vor dem aktiven Sync umgesetzt werden. 
+#### Ziel
+
+- Personen sollen mit einer institutionellen ID versehen werden, anhand dessen sie per Sync verbunden werden können
+  - Das Feld existiert zwar bereits, wird aber bei ZHdK noch nicht genutzt 
+- Tritt ein User (wieder oder neu) ein, kann er anhand dieses ID mit einer allfällig bestehenden passenden Person verbunden werden
+- Diese Modellanpassung soll bereits vor dem aktiven Sync umgesetzt werden. 
 
 #### Begriffe
 
@@ -45,7 +50,7 @@ Die Modellanpassung soll bereits vor dem aktiven Sync umgesetzt werden.
 - __Domänen-Benutzer__ oder __Gebundener Benutzer__: Benutzer welche einem externen Auth System entstammen und eine IID haben (`user.institutional_id IS NOT NULL`)
 - "Eigenständiger Benutzer" aka "ungebundener Benutzer" aka "Madek-Benutzer" = Benutzer welche nicht einem externen Auth System entstammen bzw. keine IID haben (`user.institutional_id IS NULL`)
 
-(Beachte, dass eine Madek-Instanz auch eine Auth-Anbindung haben könnte, welche nicht via IID synchronisiert, sondern z.b. via E-Mail oder Loginname. Die Benutzer erscheinen dann als "eigenständig". Das spielt aber für das folgende Konzept keine weitere Rolle). 
+(Beachte, dass eine Madek-Instanz auch eine Auth-Anbindung haben könnte, welche nicht via IID synchronisiert, sondern z.b. via E-Mail oder Loginname. Solche Benutzer erscheinen dann als "eigenständig". Das spielt aber für das folgende Konzept keine weitere Rolle). 
 
 #### Prämissen
 
@@ -68,7 +73,7 @@ Ausserdem darf keine Person/Benutzer-Kombination mit identischer Domänen-IID ex
 Domänen-Benutzer und -Personen werden durch durch den Sync erstellt, daher ist normalerweise keine manuelle Arbeit erforderlich, um die IID-Konsistenz sicherzustellen. 
 
 Q&A
-- Wie kann man bei Nicht-Domänen-Personen manuell ein ID zur Disambiguierung im Frontend hinterlegen? Das ist nicht empfohlen, aber auch nicht verboten.  
+- Q: Kann man bei Nicht-Domänen-Personen manuell ein ID zur Disambiguierung im Frontend hinterlegen? A: Das ist nicht empfohlen, aber auch nicht verboten.  
 
 #### Use Cases
 
@@ -80,18 +85,17 @@ Q&A
       - Felder: E-Mail, Login, Vorname, Nachname
     - Person finden anhand IID
       - Wenn nicht vorhanden: erstellen
-      - Wenn vorhanden: aufdatieren
-      - Felder: Vorname, Nachname (TBD: nur bei Erstellung?)
+      - Wenn vorhanden: vorläufig nichts tun. Vor/Nachname nicht ändern!
   - Sync Delete
     - Kommt erst mit dem aktiven Sync, dann nochmals genauer anschauen
     - Klar ist, dass nach dieser Variante die Person nicht vor dem Benutzer gelöscht werden kann
     - Personen mit Domänenbezug müssen die Information tragen, ob sie aktuell in der Datenquelle bestehen und wann zuletzt
 - Admin-Webapp
   - Benutzer
-    - Lokalen Benutzer erstellen mit neuer Person -> wie bisher
-    - Lokalen Benutzer erstellen mit bestehender Person -> wie bisher
-    - Lokalen Benutzer mutieren -> wie bisher
-    - Lokalen Benutzer löschen -> wie bisher
+    - Eigenständiger Benutzer erstellen mit neuer Person -> wie bisher
+    - Eigenständiger Benutzer erstellen mit bestehender Person -> wie bisher
+    - Eigenständiger Benutzer mutieren -> wie bisher
+    - Eigenständiger Benutzer löschen -> wie bisher
     - Domänen-Benutzer erstellen -> nicht möglich (wie bisher)
     - Domänen-Benutzer mutieren -> wie bisher (möglich, aber nicht unbedingt sinnvoll)
     - Domänen-Benutzer löschen -> wie bisher (möglich, aber nicht unbedingt sinnvoll)
@@ -99,7 +103,7 @@ Q&A
     - Person erstellen
       - Es kann fakultativ eine IID (z.B. "zhdk.ch" + Evento-ID) eingetragen werden (sofern keine andere Person mit dieser IID existiert)
     - Person mutieren
-      - IID kann geändert oder entfernt werden (zurück auf "local"), sofern kein Benutzer verbunden ist
+      - IID kann geändert oder entfernt werden, sofern kein Benutzer verbunden ist
     - Person löschen
       - Wie bisher: Person kann nur gelöscht werden, wenn kein Benutzer verbunden ist
     - Personen zusammenführen
@@ -109,7 +113,7 @@ Q&A
         - 2 Personen mit IID können nicht gemerget werden!
 - Webapp
   - Person erstellen (via Auswahldialog)
-    - Heikler Punkt. Hier entstehen nichtidentifizierte Personen. In der Phase vor Umsetzung des Aktiv-Syncs kann es sich dabei auch um ZHdK-Angehörige handeln. Wie lösen wir das? Idee 1: User muss eine kurze Beschreibung hinterlegen, welche nur in der Admin-Webapp ersichtlich ist. Im Admin gibt es eine Liste mit Personen, welche neu über die Webapp erstellt wurden. Die Redaktion muss dann diese Personen recherchieren und sauber einordnen (IID hinterlegen oder GND etc.), dann quittieren. 
+    - Heikler Punkt. Hier entstehen nichtidentifizierte Personen. Wir akzeptieren das mal. 
 - API
   - TBD
 
