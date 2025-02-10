@@ -20,6 +20,24 @@ Issues
 
 ## Workshops
 
+### 2025-02-10 Detailanzeige Zusatzinformationen der Personen
+
+- Zusätzliches Feld für lokale Verzeichnisdienst-Information
+- Daten aus ZAPI
+ - nonZHdK
+ - tiefste ORG-Bezeichnung
+
+- lokale Identifikation für Externer Datenbezug
+ - eigenes Textfeld
+ - Ziel: Eingabe VERZEICHNISDIENST:ID => `Lebensdaten, Beruf, VZD:ID`
+ - Auflösung der Daten in Admin App für GND, allenfalls Wikidata
+  => phoe sucht Infos zusammen
+
+
+
+***
+
+
 ### 2024-10-09 Wie werden lokale User gemanaged ?
 ![image](https://github.com/user-attachments/assets/e3e415d5-bdbe-48bb-ba3c-a181021e4f2e)
 
