@@ -47,11 +47,28 @@ siehe [#409](https://github.com/Madek/Madek/issues/409) et al.
 
 Screenshot Einstellungen
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/113bda71-4b66-4db0-b8f8-d65ae47cb148" />
+
+<p>
 
 Screenshot Notifikations-Liste
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/21e78844-a148-4dab-94b0-db33c7b4fb67" />
+
+<p>
 
 Screenshot Notifikations-Email
+
+```
+Verantwortlichkeit an Sie übertragen (3)
+* 30.04.2025
+  * 09:13 - Verantwortlichkeit für "safari testing 20250430" wurde von A-Hörnchen
+    an Sie übertragen https://domain.com/entries/rst-uuid-xyz-001
+  * 09:13 - Verantwortlichkeit für "safari testing 20250430" wurde von A-Hörnchen
+    an Sie übertragen https://domain.com/entries/rst-uuid-xyz-002
+  * 09:13 - Verantwortlichkeit für "safari testing 20250430" wurde von A-Hörnchen
+    an Sie übertragen https://domain.com/entries/rst-uuid-xyz-003
+```
 
 
 => Spezielle Konfiguration der Delegations siehe [dort](../Feature-Delegations#notifkationen-notifikationen-admin-app)
