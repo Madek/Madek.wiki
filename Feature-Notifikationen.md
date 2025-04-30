@@ -54,4 +54,4 @@ Screenshot Notifikations-Liste
 Screenshot Notifikations-Email
 
 
-Spezielle Konfiguration der Delegations siehe [dort](../Feature-Delegation)
+=> Spezielle Konfiguration der Delegations siehe [dort](../Feature-Delegations#notifkationen-notifikationen-admin-app)
