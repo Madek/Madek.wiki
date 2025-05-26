@@ -6,7 +6,7 @@ Zur weiteren Einordnung des Beitrags einer Person in Bezug auf das Medienobjekt,
 
 ### Anforderungen
 #### Allgemein
-- Personen können optional mit Rollen versehen werden
+- Personen können optional mit Rollen versehen werden. Es kann auch Personen ohne die Rollenmöglichkeit geben.
 - Die Autorschaft in Madek-Core kann ebenfalls mit Rollen versehen werden
 
 #### Admin App
