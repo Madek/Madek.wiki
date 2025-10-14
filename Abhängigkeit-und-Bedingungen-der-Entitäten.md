@@ -9,6 +9,10 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Zugriffsberechtigungen API
 - sprechende URL
 - Vertrauliche Links
+- Sets
+- übergeordneter Medieneintrag
+- untergeordneter Medieneintrag
+- Badge (Metadatum)
 
 ## Collection (Set)
 - Creator
@@ -17,11 +21,17 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Zugriffsberechtigungen Gruppen
 - Zugriffsberechtigungen API
 - sprechende URL
+- enthaltene Sets
+- enthaltene Medieneinträge
+- übergeordnetes Set
+- Badge (Metadatum)
 
 ## Person
 - Creator
 - Updator
 - Rollen
+- Personennennungen in Medieneinträgen
+- Personennennungen in Sets
 
 ## Keyword
 - Creator
@@ -36,9 +46,12 @@ Metakey
 - Updator
 - Vokabular
 - Kontext
+- enthaltene Metadaten
 
 Metadata
 - Metakey
+- Medieneintrag
+- Set
 
 Delegation
 - Supervisor User
@@ -58,19 +71,21 @@ Delegation
 - Sets als Veranwortlicher
 - API-Clients als Verantwortlicher
 - Delegation als Supervisor
+- Person
 
 ### wird gemeinsam entfernt
 - Einzelberechtigungen
-- Gruppenzugehörigkeit
+- Zugehörigkeit zu Gruppen
 
-## Person
+## Person [nur Merge möglich wenn verwendet]
 ### erforderlich
-- Nennung in Medieneinträgen
-- Nennung in Sets (Collections)
+- Nennung in Medieneinträgen (via Metakey)
+- Nennung in Sets (Collections) (via Metakey)
 
 ### wird gemeinsam entfernt
 - Creator
 - Updator
+- zugehörige URLs
 
 ## Rollen [hier starten]
 
@@ -89,10 +104,13 @@ Delegation
 ### erforderlich
 - User als Ersteller
 - User als Verantwortlicher
+- Gruppenberechtigungen
 
 ### wird gemeinsam entfernt
 - Sprechende URL
 - vertraulicher Link
+- Personenberechtigungen
+- Gruppenberechtigungen
 
 ## Set  [hier starten]
 ### erforderlich
@@ -108,7 +126,7 @@ Vokabular
 
 ### wird gemeinsam entfernt
 - Einzelberechtigungen
-- Gruppenzugehörigkeit
+- Gruppenberechtigungen
 - API-Berechtigungen
 
 ## Kontext
@@ -127,10 +145,15 @@ Metadata
 ### erforderlich
 - Keyword
 
-Keyword [hier starten]
+Keyword [nur Merge möglich wenn verwendet]
+### erforderlich
+- Nennung in Medieneinträgen (via Metakey)
+- Nennung in Sets (Collections) (via Metakey)
+
 ### wird gemeinsam entfernt
 - Creator
 - Updator
+
 
 ## Gruppen
 ### erforderlich
@@ -151,6 +174,6 @@ c) Arbeitsgruppen (Group)
 - Verantwortlicher
 
 ### wird gemeinsam entfernt
-- Berechtigungen in Medieneinträgen
-- Berechtigungen in Sets
-- Berechtigungen in Vokabularen
+- Berechtigungen in Medieneinträgen  ????
+- Berechtigungen in Sets  ????
+- Berechtigungen in Vokabularen  ????
