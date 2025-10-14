@@ -25,6 +25,8 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - enthaltene Sets
 - enthaltene Medieneinträge
 - übergeordnetes Set
+- Preview-Medieneintrag
+- Feature-Medieneintrag
 - Badge (Metadatum)
 
 ## User
@@ -193,6 +195,8 @@ nix
   - Rollennennnungen
 - ggf. Setzuweisungen  ?????
 - ggf. Medieneintragzuweisungen  ?????
+- Preview-Medieneintrag
+- Feature-Medieneintrag
 
 ### Löschen blockiert
 nix
