@@ -26,6 +26,20 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - übergeordnetes Set
 - Badge (Metadatum)
 
+## User
+- Medieneinträge Creator
+- Medieneinträge Verantwortung
+- Set Creator
+- Set Verantwortung
+- Token
+- Notifikationen
+- API Client
+- Gruppen
+- Delegation User
+- Delegation Supervision
+- Media-File
+
+
 ## Person
 - Creator
 - Updator
@@ -58,6 +72,11 @@ Delegation
 - User
 - Gruppen
 
+Media-File
+- User
+- Medieneintrag
+- Previews
+- Original-File
 
 ***
 
@@ -72,10 +91,21 @@ Delegation
 - API-Clients als Verantwortlicher
 - Delegation als Supervisor
 - Person
+- login
+- E-Mail
 
 ### wird gemeinsam entfernt
 - Einzelberechtigungen
 - Zugehörigkeit zu Gruppen
+
+### Löschen blockiert
+- Medieneinträge als Ersteller
+- Medieneinträge als Verantwortlicher
+- Sets als Ersteller
+- Sets als Veranwortlicher
+- API-Clients als Verantwortlicher
+- Delegation als Supervisor
+
 
 ## Person [nur Merge möglich wenn verwendet]
 ### erforderlich
@@ -87,8 +117,15 @@ Delegation
 - Updator
 - zugehörige URLs
 
+### Löschen blockiert
+- Nennung in Medieneinträgen (via Metakey)
+- Nennung in Sets (Collections) (via Metakey)
+
 ## Rollen [hier starten]
 
+### Löschen blockiert
+- Nennung in Medieneinträgen (via Metakey)
+- Nennung in Sets (Collections) (via Metakey)
 
 ## Delegation
 ### erforderlich
@@ -99,6 +136,10 @@ Delegation
 ### wird gemeinsam entfernt
 - Creator
 - Updator
+
+### Löschen blockiert
+- Supervisor User
+- Gruppen ????
 
 ## Medieneintrag  [hier starten]
 ### erforderlich
@@ -111,6 +152,16 @@ Delegation
 - vertraulicher Link
 - Personenberechtigungen
 - Gruppenberechtigungen
+- API-Freigaben
+- Metadaten
+- Keywordzuweisungen
+- Personennennungen
+- Medien-File inkl. 
+  - Orginal-File
+  - Previews
+
+### Löschen blockiert
+nix
 
 ## Set  [hier starten]
 ### erforderlich
@@ -119,19 +170,34 @@ Delegation
 
 ### wird gemeinsam entfernt
 - Sprechende URL
+- Personenberechtigungen
+- Gruppenberechtigungen
+- API-Freigaben
+- Metadaten
+- Keywordzuweisungen
+- Personennennungen
 
-Vokabular
+### Löschen blockiert
+nix
+
+## Vokabular
 ### erforderlich
 - Metakey
 
 ### wird gemeinsam entfernt
 - Einzelberechtigungen
 - Gruppenberechtigungen
-- API-Berechtigungen
+- API-Freigaben
+
+### Löschen blockiert
+- Meta-Key
 
 ## Kontext
 ### erforderlich
 - Metakey
+
+### Löschen blockiert
+- Meta-Key
 
 ## Metakey
 ### erfoderlich
@@ -141,11 +207,14 @@ Vokabular
 - Creator
 - Updator
 
-Metadata
+### Löschen blockiert
+- Metadata
+
+## Metadata
 ### erforderlich
 - Keyword
 
-Keyword [nur Merge möglich wenn verwendet]
+## Keyword [nur Merge möglich wenn verwendet]
 ### erforderlich
 - Nennung in Medieneinträgen (via Metakey)
 - Nennung in Sets (Collections) (via Metakey)
@@ -153,6 +222,10 @@ Keyword [nur Merge möglich wenn verwendet]
 ### wird gemeinsam entfernt
 - Creator
 - Updator
+
+### Löschen blockiert
+- eingesetzt in Medieneintrag
+- eingesetzt in Set
 
 
 ## Gruppen
@@ -174,6 +247,11 @@ c) Arbeitsgruppen (Group)
 - Verantwortlicher
 
 ### wird gemeinsam entfernt
+- Berechtigungen in Medieneinträgen  ????
+- Berechtigungen in Sets  ????
+- Berechtigungen in Vokabularen  ????
+
+### Löschen blockiert
 - Berechtigungen in Medieneinträgen  ????
 - Berechtigungen in Sets  ????
 - Berechtigungen in Vokabularen  ????
