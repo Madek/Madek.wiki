@@ -293,3 +293,28 @@ nix
 - Berechtigungen in Medieneinträgen  ????
 - Berechtigungen in Sets  ????
 - Berechtigungen in Vokabularen  ????
+
+
+## Media-File
+### erforderlich
+- Uploader (User)
+- Previews
+- Originalfile
+
+### wird gemeinsam entfernt
+- Previews
+- Originalfile
+
+### Löschen blockiert
+(löschen individuell nicht möglich)
+
+
+## Previews
+### erforderlich
+- Previewobjekt
+
+### wird gemeinsam entfernt
+- Previewobjekt
+
+### Löschen blockiert
+nix (nur in Admin App möglich !)
