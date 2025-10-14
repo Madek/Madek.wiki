@@ -1,23 +1,42 @@
 Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entfernen von Daten
 
 # Abhängigketen
-Medieneintrag
-Creator
-Responsible
+## Medieneintrag
+- Creator
+- Responsible (User / Delegation)
+- Zugriffsberechtigungen User
+- Zugriffsberechtigungen Gruppen
+- sprechende URL
+- Vertrauliche Links
 
-Collection (Set)
-Creator
-Responsible
+## Collection (Set)
+- Creator
+- Responsible (User / Delegation)
+- Zugriffsberechtigungen User
+- Zugriffsberechtigungen Gruppen
+- sprechende URL
 
-Person
+## Person
+- Creator
+- Updator
+- Rollen
 
-Keyword
+## Keyword
+- Creator
+- Updator
 
 Role
+- Creator
+- Updator
 
 Metakey
+- Creator
+- Updator
+- Vokabular
+- Kontext
 
 Metadata
+- Metakey
 
 # Löschabhängigkeiten
 
@@ -35,10 +54,18 @@ wird gemeinsam entfernt
 - Gruppenzugehörigkeit
 
 ## Person
+### erforderlich
 - Nennung in Medieneinträgen
 - Nennung in Sets (Collections)
 
-## Medieneintrag
+### wird gemeinsam entfernt
+- Creator
+- Updator
+
+## Rollen [hier starten]
+
+
+## Medieneintrag  [hier starten]
 ### erforderlich
 - User als Ersteller
 - User als Verantwortlicher
@@ -47,7 +74,7 @@ wird gemeinsam entfernt
 - Sprechende URL
 - vertraulicher Link
 
-## Set
+## Set  [hier starten]
 ### erforderlich
 - User als Ersteller
 - User als Verantwortlicher
@@ -56,12 +83,32 @@ wird gemeinsam entfernt
 - Sprechende URL
 
 Vokabular
+### erforderlich
+- Metakey
 
-Kontext
+### wird gemeinsam entfernt
+- Einzelberechtigungen
+- Gruppenzugehörigkeit
+- API-Berechtigungen
 
-Metakey
+## Kontext
+### erforderlich
+- Metakey
+
+## Metakey
+### erfoderlich
+- Metadata
+
+### wird gemeinsam entfernt
+- Creator
+- Updator
 
 Metadata
+erforderlich
+- Keyword
 
-Keyword
+Keyword [hier starten]
+### wird gemeinsam entfernt
+- Creator
+- Updator
 
