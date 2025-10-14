@@ -52,28 +52,28 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Creator
 - Updator
 
-Role
+## Role
 - Creator
 - Updator
 
-Metakey
+## Metakey
 - Creator
 - Updator
 - Vokabular
 - Kontext
 - enthaltene Metadaten
 
-Metadata
+## Metadata
 - Metakey
 - Medieneintrag
 - Set
 
-Delegation
+## Delegation
 - Supervisor User
 - User
 - Gruppen
 
-Media-File
+## Media-File
 - User
 - Medieneintrag
 - Previews
