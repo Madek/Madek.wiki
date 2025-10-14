@@ -121,7 +121,14 @@ Media-File
 - Nennung in Medieneinträgen (via Metakey)
 - Nennung in Sets (Collections) (via Metakey)
 
-## Rollen [hier starten]
+## Rollen
+### erforderlich
+- Creator (User)
+- Updator (User)
+
+### wird gemeinsam entfernt
+- Creator
+- Updator
 
 ### Löschen blockiert
 - Nennung in Medieneinträgen (via Metakey)
@@ -141,7 +148,7 @@ Media-File
 - Supervisor User
 - Gruppen ????
 
-## Medieneintrag  [hier starten]
+## Medieneintrag  [hier löschen starten]
 ### erforderlich
 - User als Ersteller
 - User als Verantwortlicher
@@ -200,8 +207,8 @@ nix
 - Meta-Key
 
 ## Metakey
-### erfoderlich
-- Metadata
+### erforderlich
+- Metadata  ???
 
 ### wird gemeinsam entfernt
 - Creator
@@ -210,9 +217,20 @@ nix
 ### Löschen blockiert
 - Metadata
 
-## Metadata
+## Metadatum
 ### erforderlich
-- Keyword
+- Creator
+- Updator
+- ggf. Keyword
+- ggf. Person
+
+### wird gemeinsam entfernt
+- Creator
+- Updator
+
+### Löschen blockiert
+- verwendet in Medieneintrag
+- verwendet in Set
 
 ## Keyword [nur Merge möglich wenn verwendet]
 ### erforderlich
