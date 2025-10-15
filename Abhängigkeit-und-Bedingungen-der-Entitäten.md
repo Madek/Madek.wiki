@@ -51,10 +51,17 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Personennennungen in Sets
 
 ## Keyword
+- Metakey
+- Medieneintrag
+- Set
 - Creator
-- Updator
+- Updator ???
 
 ## Role
+- Person ?
+- Rollenliste
+- Medieneintrag
+- Set
 - Creator
 - Updator
 
@@ -69,11 +76,15 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Metakey
 - Medieneintrag
 - Set
+- Creator ?
+- Updator ?
 
 ## Delegation
 - Supervisor User
 - User
 - Gruppen
+- Creator ?
+- Updator ?
 
 ## Media-File
 - User
@@ -101,7 +112,7 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 ### wird gemeinsam entfernt
 - Einzelberechtigungen
 - Zugehörigkeit zu Gruppen
-- zugehöriges Media-File
+- zugehöriges Media-File (=> File und Previews)
 
 ### Löschen blockiert
 - Medieneinträge als Ersteller
@@ -110,16 +121,15 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Sets als Verantwortlicher
 - API-Clients als Verantwortlicher
 - Delegation als Supervisor
+- ev. letzter User in Arbeitsgruppe (Group) ???
 
 
-## Person [nur Merge möglich wenn verwendet]
+## Person (`SinglePerson` & `PeopleGroup`) [nur Merge möglich wenn verwendet]
 ### erforderlich
 - Nennung in Medieneinträgen (via Metakey)
 - Nennung in Sets (Collections) (via Metakey)
 
 ### wird gemeinsam entfernt
-- Creator
-- Updator
 - zugehörige URLs Personenseite
 
 ### Löschen blockiert
@@ -133,12 +143,15 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Updator (User)
 
 ### wird gemeinsam entfernt
-- Creator
-- Updator
+- .
 
 ### Löschen blockiert
 - eingesetzt in Medieneintrag (via Metadatum / Metakey)
 - eingesetzt in Set (via Metadatum / Metakey)
+
+
+## Person (``PeopleInstitutionalGroup`) [nur Merge möglich wenn verwendet]
+tbd.
 
 
 ## Delegation
@@ -146,10 +159,11 @@ Datenabhängigkeiten und Bedingungen der Entitäten, Restriktionen beim Entferne
 - Supervisor User
 - Gruppen ????
 - User ????
-
-### wird gemeinsam entfernt
 - Creator
 - Updator
+
+### wird gemeinsam entfernt
+- .
 
 ### Löschen blockiert
 - Supervisor User
@@ -227,10 +241,11 @@ nix
 ## Metakey
 ### erforderlich
 - Metadata  ???
-
-### wird gemeinsam entfernt
 - Creator
 - Updator
+
+### wird gemeinsam entfernt
+- .
 
 ### Löschen blockiert
 - Metadata
@@ -244,8 +259,7 @@ nix
 - ggf. Person
 
 ### wird gemeinsam entfernt
-- Creator
-- Updator
+- .
 
 ### Löschen blockiert
 (löschen nur über Webapp möglich) ???
@@ -259,8 +273,7 @@ nix
 - Updator
 
 ### wird gemeinsam entfernt
-- Creator
-- Updator
+- .
 
 ### Löschen blockiert
 - eingesetzt in Medieneintrag (via Metadatum / Metakey)
